@@ -1,0 +1,35 @@
+[2025-10-23T04:32:04.847Z] [ERROR] Falha na execução principal: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+[2025-10-23T04:46:34.114Z] [ERROR] Falha na execução principal: connect ECONNREFUSED 127.0.0.1:27017, connect ECONNREFUSED ::1:27017
+[2025-10-24T21:39:59.209Z] [ERROR] Falha na execução principal: connect ECONNREFUSED 127.0.0.1:27017, connect ECONNREFUSED ::1:27017
+[2025-10-24T22:21:42.058Z] [INFO] Inserido em produtos: 68fbfbf6b291a236e54120a6
+[2025-10-24T22:21:42.072Z] [INFO] Produto criado com id 68fbfbf6b291a236e54120a6
+[2025-10-24T22:21:42.086Z] [INFO] Inserido em clientes: 68fbfbf6b291a236e54120a7
+[2025-10-24T22:21:42.087Z] [INFO] Cliente criado com id 68fbfbf6b291a236e54120a7
+[2025-10-24T22:21:42.103Z] [INFO] Inserido em pedidos: 68fbfbf6b291a236e54120a8
+[2025-10-24T22:21:42.104Z] [INFO] Pedido criado com id 68fbfbf6b291a236e54120a8
+[2025-10-24T23:42:30.553Z] [INFO] Inserido em produtos: 68fc0ee675de7a1c03d9f8ba
+[2025-10-24T23:42:30.557Z] [INFO] Produto criado com id 68fc0ee675de7a1c03d9f8ba
+[2025-10-24T23:42:30.562Z] [INFO] Inserido em clientes: 68fc0ee675de7a1c03d9f8bb
+[2025-10-24T23:42:30.563Z] [INFO] Cliente criado com id 68fc0ee675de7a1c03d9f8bb
+[2025-10-24T23:42:30.567Z] [INFO] Inserido em pedidos: 68fc0ee675de7a1c03d9f8bc
+[2025-10-24T23:42:30.568Z] [INFO] Pedido criado com id 68fc0ee675de7a1c03d9f8bc
+[2025-10-25T00:06:02.978Z] [ERROR] Falha na execução principal: Assignment to constant variable.
+[2025-10-25T00:09:08.987Z] [ERROR] Falha na execução principal: Assignment to constant variable.
+[2025-10-25T00:09:47.240Z] [INFO] Inserido em produtos: 68fc154bc533d5c0005e213e
+[2025-10-25T00:09:47.243Z] [INFO] Produto criado com id 68fc154bc533d5c0005e213e
+[2025-10-25T00:09:47.248Z] [INFO] Inserido em produtos: 68fc154bc533d5c0005e213f
+[2025-10-25T00:09:47.249Z] [INFO] Produto criado com id 68fc154bc533d5c0005e213f
+[2025-10-25T00:09:47.252Z] [INFO] Inserido em produtos: 68fc154bc533d5c0005e2140
+[2025-10-25T00:09:47.253Z] [INFO] Produto criado com id 68fc154bc533d5c0005e2140
+[2025-10-25T00:09:47.256Z] [INFO] Inserido em produtos: 68fc154bc533d5c0005e2141
+[2025-10-25T00:09:47.257Z] [INFO] Produto criado com id 68fc154bc533d5c0005e2141
+[2025-10-25T00:09:47.260Z] [INFO] Inserido em produtos: 68fc154bc533d5c0005e2142
+[2025-10-25T00:09:47.262Z] [INFO] Produto criado com id 68fc154bc533d5c0005e2142
+[2025-10-25T00:09:47.266Z] [INFO] Inserido em clientes: 68fc154bc533d5c0005e2143
+[2025-10-25T00:09:47.266Z] [INFO] Cliente criado com id 68fc154bc533d5c0005e2143
+[2025-10-25T00:09:47.270Z] [INFO] Inserido em clientes: 68fc154bc533d5c0005e2144
+[2025-10-25T00:09:47.271Z] [INFO] Cliente criado com id 68fc154bc533d5c0005e2144
+[2025-10-25T00:09:47.274Z] [INFO] Inserido em clientes: 68fc154bc533d5c0005e2145
+[2025-10-25T00:09:47.276Z] [INFO] Cliente criado com id 68fc154bc533d5c0005e2145
+[2025-10-25T00:09:47.281Z] [INFO] Inserido em pedidos: 68fc154bc533d5c0005e2146
+[2025-10-25T00:09:47.282Z] [INFO] Pedido criado com id 68fc154bc533d5c0005e2146
